@@ -1,0 +1,13 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+	"files": { "includes": ["src/**", "tests/**"] },
+	"formatter": { "indentStyle": "tab", "lineWidth": 100 },
+	"linter": {
+		"rules": {
+			"preset": "recommended",
+			"complexity": { "useOptionalChain": "error" },
+			"correctness": { "noUnusedVariables": "error" },
+			"style": { "noNonNullAssertion": "error" }
+		}
+	}
+}

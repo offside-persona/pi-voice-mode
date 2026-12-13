@@ -7,6 +7,8 @@ Three modes decide which halves are active: `s2s` both, `s2t` only
 speech-to-text, and `t2s` only text-to-speech. `/voice mode` changes that for
 the current session without touching the config.
 
+![Demo](demo.gif)
+
 ## Requirements
 
 - `ffmpeg` and `ffplay` on `PATH` (ffplay ships with ffmpeg).
